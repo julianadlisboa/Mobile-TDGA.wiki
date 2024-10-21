@@ -1,1 +1,2 @@
-Akira 
+## Akira Toryama
+Akira Toriyama, nascido em 5 de abril de 1955 em Nagoya, Japão, construiu uma das trajetórias mais emblemáticas do mundo dos mangás e animes. Seu estilo simples e muito influente, combinado com sua habilidade em contar histórias cativantes, o colocou como um dos maiores nomes da cultura pop global. Para entender a importância dele, imagine uma pessoa que criou algo tão popular quanto Harry Potter ou Star Wars, mas em forma de desenho. Toriyama é o criador de Dragon Ball, uma série que mudou o jeito como os quadrinhos e animes japoneses são vistos.
