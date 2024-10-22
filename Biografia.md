@@ -18,7 +18,7 @@ Akira Toriyama, nascido em 5 de abril de 1955 em Nagoya, Japão, construiu uma d
 
 
 ## Retorno de Dragon Ball
-  Em 2015, Akira 
+  Em 2015, o autor retornou ao universo de Dragon Ball Super para supervisionar novos filmes, roteiro, o design dos novos personagens e o lançamento da série. O anime expande a história após os eventos de Dragon Ball Z, com novos vilões, transformações e aventuras. Ele manteve sua mão firme nas decisões criativas, revitalizando o interesse dos fãs antigos e atraindo novas gerações.   
 
 
 ## Curiosidades 
