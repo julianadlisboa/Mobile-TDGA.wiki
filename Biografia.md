@@ -23,6 +23,7 @@ Akira Toriyama, nascido em 5 de abril de 1955 em Nagoya, Japão, construiu uma d
 
 ## Curiosidades 
  Toriyama tem um estilo de vida bem reservado e sempre se manteve discreto em relação à vida pública, raramente aparecendo em eventos, já chegou a dizer que prefere cuidar de seu jardim do que comparecer a premiações. Mesmo assim, ele é extremamente respeitado por outros criadores de mangás. Autores como Eiichiro Oda (One Piece) E Masashi Kishimoto (Naruto) frequentemente mencionam que foram profundamente inspirados por ele. Além disso, ele trabalha de uma forma bem peculiar. Evita bastante o uso de assistentes, o que é incomum para criadores desse porte, desenha a maior parte das suas histórias sozinho, que reflete sua personalidade.
+
   Toryama frequentemente usa o pássaro "Tori" como mascote. É a representação fictícia do autor de Dragon Ball, Dr. Slump, e vários outros mangas. Ele aparece pela série para aparições humorosas geralmente em três formas: Tori, um pássaro azul, Robo-Toriyama, um robô, e uma versão humana. Seu estúdio se chama Bird Studio em referência a esse símbolo também. 
 
 
