@@ -78,7 +78,12 @@ Esse código, então, exibe uma tela com um carrossel que passa automaticamente 
 
 
 
+                                            JOGO
+![WhatsApp Image 2024-11-14 at 23 54 14](https://github.com/user-attachments/assets/9a83f053-ab53-48ed-a01d-52da8b00a50d)
 
+![WhatsApp Image 2024-11-14 at 23 54 14 (1)](https://github.com/user-attachments/assets/9dbd77ea-f8a0-4b82-92f9-cbad7635131a)
+![WhatsApp Image 2024-11-14 at 23 54 14 (2)](https://github.com/user-attachments/assets/7b83b6ea-e613-4683-926a-b6b5d4a6cb26)
+![WhatsApp Image 2024-11-14 at 23 54 14 (3)](https://github.com/user-attachments/assets/2a64486d-85c4-46cc-a229-2317588eddfe)
 
 
 
