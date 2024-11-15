@@ -78,12 +78,74 @@ Esse código, então, exibe uma tela com um carrossel que passa automaticamente 
 
 
 
-                                            JOGO
-![WhatsApp Image 2024-11-14 at 23 54 14](https://github.com/user-attachments/assets/9a83f053-ab53-48ed-a01d-52da8b00a50d)
+                                            TRABALHOS
 
-![WhatsApp Image 2024-11-14 at 23 54 14 (1)](https://github.com/user-attachments/assets/9dbd77ea-f8a0-4b82-92f9-cbad7635131a)
-![WhatsApp Image 2024-11-14 at 23 54 14 (2)](https://github.com/user-attachments/assets/7b83b6ea-e613-4683-926a-b6b5d4a6cb26)
-![WhatsApp Image 2024-11-14 at 23 54 14 (3)](https://github.com/user-attachments/assets/2a64486d-85c4-46cc-a229-2317588eddfe)
+
+![WhatsApp Image 2024-11-14 at 23 58 06](https://github.com/user-attachments/assets/92dddfd3-dbb1-4934-b665-f6ba6293feb2)
+
+
+![WhatsApp Image 2024-11-14 at 23 58 06 (1)](https://github.com/user-attachments/assets/7bb775d5-fdef-4b90-97ee-a6c94425eea0)
+
+
+![WhatsApp Image 2024-11-14 at 23 58 06 (2)](https://github.com/user-attachments/assets/227e559f-74a6-44ec-8bdc-cafe999aa053)
+
+
+![WhatsApp Image 2024-11-14 at 23 58 06 (3)](https://github.com/user-attachments/assets/9f105311-5578-4d10-bd04-a80bd145aba5)
+
+
+ * A classe Tra é um widget que exibe a tela de trabalhos e permite a navegação para outras telas (Jog, Ser, e Fil). Ela herda de StatelessWidget, indicando que o conteúdo é estático e não precisa de mudanças dinâmicas.
+
+ 
+* Scaffold: Define a estrutura básica da tela com fundo roxo claro e uma AppBar.
+ * AppBar: Inclui um botão de voltar (voltar.png) que usa Navigator.pop(context) para retornar à tela anterior.
+
+ * Botões de Navegação:
+-Três ElevatedButtons, cada um estilizado com cor roxa e texto branco.
+
+-Cada botão tem um Navigator.push para abrir uma das telas: Jog, Ser, ou Fil.
+
+-Estilo de botão customizado com ButtonStyle, incluindo cor de fundo, cor do texto, padding e tamanho fixo, e bordas arredondadas.
+
+
+Este código cria uma tela com duas imagens exibidas no centro e três botões que permitem navegar para telas diferentes (Jogos, Séries, Filmes). Ele usa Navigator.push para a navegação e estiliza os botões para consistência na aparência.
+
+
+
+                                       JOGOS , SÉRIES E FILMES
+
+![WhatsApp Image 2024-11-14 at 23 55 27](https://github.com/user-attachments/assets/874164ed-6514-418a-8d1e-c9e2986259e2)
+
+
+![WhatsApp Image 2024-11-14 at 23 55 27 (1)](https://github.com/user-attachments/assets/e9caa943-35da-4443-8426-e95e7252b265)
+
+
+![WhatsApp Image 2024-11-14 at 23 55 27 (2)](https://github.com/user-attachments/assets/8999586c-a367-4d69-ba88-1743c75e6535)
+
+
+![WhatsApp Image 2024-11-14 at 23 55 27 (3)](https://github.com/user-attachments/assets/81054d6e-23df-43a3-984d-2168706ed240)
+
+
+![WhatsApp Image 2024-11-14 at 23 56 50](https://github.com/user-attachments/assets/fd7677f8-83b3-4773-81e1-adde666d3103)
+
+
+![WhatsApp Image 2024-11-14 at 23 56 50 (1)](https://github.com/user-attachments/assets/9800676f-bf14-4813-b0d6-4c5f08a57e06)
+
+
+![WhatsApp Image 2024-11-14 at 23 56 50 (2)](https://github.com/user-attachments/assets/d020ffe6-862f-490d-9810-21ff5fe04790)
+
+
+![WhatsApp Image 2024-11-14 at 23 54 14 (4)](https://github.com/user-attachments/assets/6a15e6c8-cf5b-4603-a605-cf55fd3303f8)
+
+
+![WhatsApp Image 2024-11-14 at 23 54 14 (5)](https://github.com/user-attachments/assets/832724c5-d128-4c85-930d-b165d7708804)
+
+
+![WhatsApp Image 2024-11-14 at 23 54 14 (6)](https://github.com/user-attachments/assets/b9ac99ba-e1b6-41c1-846a-3719ebd019b0)
+
+
+![WhatsApp Image 2024-11-14 at 23 54 14 (7)](https://github.com/user-attachments/assets/ecb46619-ca08-4a72-b322-4ec6fee4d287)
+
+
 
 
 
