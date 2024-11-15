@@ -66,10 +66,19 @@ Essencialmente, o código exibe uma tela de perfil com imagem, nome, e descriç�
 
  * Carrossel de Imagens: Utiliza o CarouselSlider para exibir o carrossel, que passa automaticamente pelas imagens.
  * CarouselOptions configura o carrossel com opções como:
- -height: altura do carrossel.
- -autoPlay: define que o carrossel passa automaticamente.
+ 
+-height: altura do carrossel.
+ 
+-autoPlay: define que o carrossel passa automaticamente.
+
  -enlargeCenterPage: aumenta a imagem central para destacá-la.
+
+
 Esse código, então, exibe uma tela com um carrossel que passa automaticamente por um conjunto de imagens das empresas, além de um botão de navegação para voltar ao menu principal.
+
+
+
+
 
 
 
