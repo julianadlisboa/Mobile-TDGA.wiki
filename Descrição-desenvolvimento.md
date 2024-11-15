@@ -25,6 +25,7 @@ Corpo da Tela (Body):
 
 O conteúdo está em um SingleChildScrollView, permitindo rolar para ver tudo.
 Dentro do Padding (margem nas laterais), é usada uma Column para organizar os widgets em ordem vertical.
+
 Exibição de Cada Biografia:
 
 O map percorre a lista biografia e cria um conjunto de widgets para cada item.
@@ -60,6 +61,8 @@ CarouselOptions configura o carrossel com opções como:
 height: altura do carrossel.
 autoPlay: define que o carrossel passa automaticamente.
 enlargeCenterPage: aumenta a imagem central para destacá-la.
+
+
 Esse código, então, exibe uma tela com um carrossel que passa automaticamente por um conjunto de imagens das empresas, além de um botão de navegação para voltar ao menu principal.
 
 ![c7e36e49-ae5e-4fdf-ba3d-6c8813361240](https://github.com/user-attachments/assets/e6d24d8a-f1d4-4a23-88aa-13ab09fb8425)
@@ -86,6 +89,7 @@ A função map percorre a lista filmes e cria um conjunto de widgets para cada f
 Container: Exibe o nome do filme em um fundo roxo escuro, com bordas arredondadas.
 Texto: Mostra a descrição do filme logo abaixo do nome.
 Espaçamento: SizedBox é usado para separar o conteúdo verticalmente.
+
 Resumo
 Esse código monta uma tela onde os filmes de Dragon Ball são exibidos em uma lista, com título e descrição. O botão de voltar na AppBar leva o usuário de volta para outra tela (Ser). É uma interface simples e organizada para mostrar informações de uma lista de filmes.
 
@@ -119,6 +123,7 @@ O map percorre a lista jogos e cria um conjunto de widgets para cada item:
 Container: Exibe o nome do jogo em um fundo roxo escuro, com bordas arredondadas, e texto branco.
 Texto: Exibe a descrição do jogo logo abaixo do nome.
 Espaçamento: SizedBox é usado para adicionar espaçamento vertical entre os elementos.
+
 Resumo
 Esse código monta uma tela com uma lista de jogos associados a Akira Toriyama, exibindo o nome e a descrição de cada jogo. A barra superior contém botões para navegar entre outras telas (Tra e Ser). Essa interface é simples e usa Column para listar os jogos com uma aparência organizada.
 
@@ -152,6 +157,7 @@ A função map percorre a lista series e cria um conjunto de widgets para cada i
 Container: Exibe o nome da série com um fundo roxo escuro e bordas arredondadas, estilizado em branco e negrito.
 Texto: Exibe a descrição da série logo abaixo do nome.
 Espaçamento: SizedBox adiciona espaço entre os itens para melhorar a legibilidade.
+
 Resumo
 Esse código cria uma tela onde cada série de Akira Toriyama é exibida com nome e descrição. A AppBar tem botões de navegação para outras telas (Jog e Fil), e os itens da lista são apresentados de forma organizada com Column e espaçamento. A interface é simples e estilizada para destacar cada série de forma clara.
 
