@@ -13,7 +13,38 @@ https://github.com/user-attachments/assets/57bfb830-4a42-4009-beba-b4729b3b06da
 
 
 ## Código 
-                                              BIOGRAFIA
+                                                  AKIRA TORIYAMA                                           
+
+![WhatsApp Image 2024-11-14 at 23 59 03 (1)](https://github.com/user-attachments/assets/0c999a01-2878-4ad0-b63c-86df60c55a05)
+
+
+![WhatsApp Image 2024-11-14 at 23 59 03 (2)](https://github.com/user-attachments/assets/142f8f5f-d79a-4742-aec6-1dd162e70b0b)
+
+
+![WhatsApp Image 2024-11-14 at 23 59 03 (3)](https://github.com/user-attachments/assets/0eeab0c5-1c38-48b2-adf4-963860b73289)
+
+
+
+ * Função Principal: void main()= Inicializa a aplicação, chamando o widget MainApp como ponto de entrada.
+
+ * Classe MainApp: Configura o tema global do aplicativo usando o ThemeData, definindo uma cor de fundo padrão.
+Define TelaMenu como a tela inicial (ou "home") da aplicação.
+
+
+ * Scaffold: Configura a estrutura básica da tela com uma cor de fundo roxa.
+
+ * Stack: Permite sobrepor elementos, mas neste caso contém apenas uma coluna (Column) centralizada.
+
+ * Column: Organiza os elementos verticalmente: Imagem do título (titulo.png), imagem do personagem (akira.png), três ElevatedButtons, cada um com estilização personalizada.
+
+* Cada botão direciona para uma tela específica (Bio, Emp, ou Tra) ao ser pressionado, usando Navigator.push para empilhar a nova tela sobre a atual.
+
+
+cria uma tela de menu inicial com imagens e botões que levam a outras telas relacionadas ao trabalho de Akira Toriyama, com navegação simples e estilização para uma experiência visual consistente.
+
+
+
+                                                           BIOGRAFIA
 
 
 ![WhatsApp Image 2024-11-14 at 23 50 49 (1)](https://github.com/user-attachments/assets/54e58323-ceed-4ddb-920f-d65952e3d3d9)
@@ -43,6 +74,7 @@ https://github.com/user-attachments/assets/57bfb830-4a42-4009-beba-b4729b3b06da
  * Texto (texto): Exibe o texto de descrição dentro de um Container com um fundo roxo escuro e bordas arredondadas;
 
 Essencialmente, o código exibe uma tela de perfil com imagem, nome, e descrição. Ele usa SingleChildScrollView para rolagem, e uma Column para organizar os elementos da biografia na tela.
+
 
 
 
@@ -78,6 +110,14 @@ Esse código, então, exibe uma tela com um carrossel que passa automaticamente 
 
 
 
+
+
+
+
+
+
+
+
                                             TRABALHOS
 
 
@@ -108,6 +148,15 @@ Esse código, então, exibe uma tela com um carrossel que passa automaticamente 
 
 
 Este código cria uma tela com duas imagens exibidas no centro e três botões que permitem navegar para telas diferentes (Jogos, Séries, Filmes). Ele usa Navigator.push para a navegação e estiliza os botões para consistência na aparência.
+
+
+
+
+
+
+
+
+
 
 
 
@@ -147,8 +196,15 @@ Este código cria uma tela com duas imagens exibidas no centro e três botões q
 
 
 
+Todas essas páginas representam os trabalhos feitos por ele
+ 
 
+* Todas telas contém:
 
+- Scaffold: Estrutura básica da tela, com um fundo roxo claro e uma AppBar.
 
+- AppBar: A barra superior contém: Um botão de navegação para a tela Tra com um ícone de casa (home.png). E Um botão de navegação para a tela Ser com um ícone de seguir (seguir.png).
 
+- Container: Exibe o nome do jogo em um fundo roxo escuro, com bordas arredondadas, e texto branco.
 
+Esse código montou telas onde os jogos, series e filmes dele foram exibidos em uma lista, com título e descrição. O botão de voltar na AppBar leva o usuário de volta para outra tela na qual pode ser para ver o próximo ou voltar para home(trabalhos). 
