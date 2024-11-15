@@ -35,7 +35,7 @@ Texto (texto): Exibe o texto de descrição dentro de um Container com um fundo 
 Essencialmente, o código exibe uma tela de perfil com imagem, nome, e descrição. Ele usa SingleChildScrollView para rolagem, e uma Column para organizar os elementos da biografia na tela.
 
 
-##EMPRESA
+## EMPRESA
 Classe Emp:
 
 É o ponto de entrada do app (runApp(Emp());) e configura o MaterialApp com a tela CarouselDemo como página principal.
