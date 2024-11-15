@@ -33,6 +33,7 @@ Imagem do Título (titulo): Mostra uma imagem.
 Imagem da Biografia (imagem): Mostra outra imagem com bordas arredondadas.
 Nome (nome): Exibe o nome da pessoa com um estilo maior.
 Texto (texto): Exibe o texto de descrição dentro de um Container com um fundo roxo escuro e bordas arredondadas.
+
 Resumo:
 
 Essencialmente, o código exibe uma tela de perfil com imagem, nome, e descrição. Ele usa SingleChildScrollView para rolagem, e uma Column para organizar os elementos da biografia na tela.
