@@ -64,13 +64,11 @@ Essencialmente, o código exibe uma tela de perfil com imagem, nome, e descriç�
  * Scaffold: Cria a estrutura básica da tela com um fundo roxo claro e uma AppBar.
  * AppBar: Mostra um botão de voltar que, ao ser pressionado, navega para a tela TelaMenu.
 
-          Carrossel de Imagens:
-Utiliza o CarouselSlider para exibir o carrossel, que passa automaticamente pelas imagens.
-Cada item do carrossel exibe duas imagens da lista empresas.
-CarouselOptions configura o carrossel com opções como:
-height: altura do carrossel.
-autoPlay: define que o carrossel passa automaticamente.
-enlargeCenterPage: aumenta a imagem central para destacá-la.
+ * Carrossel de Imagens: Utiliza o CarouselSlider para exibir o carrossel, que passa automaticamente pelas imagens.
+ * CarouselOptions configura o carrossel com opções como:
+ -height: altura do carrossel.
+ -autoPlay: define que o carrossel passa automaticamente.
+ -enlargeCenterPage: aumenta a imagem central para destacá-la.
 Esse código, então, exibe uma tela com um carrossel que passa automaticamente por um conjunto de imagens das empresas, além de um botão de navegação para voltar ao menu principal.
 
 
