@@ -33,6 +33,8 @@ Imagem do Título (titulo): Mostra uma imagem.
 Imagem da Biografia (imagem): Mostra outra imagem com bordas arredondadas.
 Nome (nome): Exibe o nome da pessoa com um estilo maior.
 Texto (texto): Exibe o texto de descrição dentro de um Container com um fundo roxo escuro e bordas arredondadas.
+Resumo:
+
 Essencialmente, o código exibe uma tela de perfil com imagem, nome, e descrição. Ele usa SingleChildScrollView para rolagem, e uma Column para organizar os elementos da biografia na tela.
 
 
@@ -62,6 +64,7 @@ height: altura do carrossel.
 autoPlay: define que o carrossel passa automaticamente.
 enlargeCenterPage: aumenta a imagem central para destacá-la.
 
+Resumo:
 
 Esse código, então, exibe uma tela com um carrossel que passa automaticamente por um conjunto de imagens das empresas, além de um botão de navegação para voltar ao menu principal.
 
@@ -90,7 +93,8 @@ Container: Exibe o nome do filme em um fundo roxo escuro, com bordas arredondada
 Texto: Mostra a descrição do filme logo abaixo do nome.
 Espaçamento: SizedBox é usado para separar o conteúdo verticalmente.
 
-Resumo
+Resumo:
+
 Esse código monta uma tela onde os filmes de Dragon Ball são exibidos em uma lista, com título e descrição. O botão de voltar na AppBar leva o usuário de volta para outra tela (Ser). É uma interface simples e organizada para mostrar informações de uma lista de filmes.
 
 ![5c41f102-0c9c-4667-9c3d-afa633966312](https://github.com/user-attachments/assets/f5735cdb-4f36-468d-b582-ae66ff72bf76)
@@ -124,7 +128,8 @@ Container: Exibe o nome do jogo em um fundo roxo escuro, com bordas arredondadas
 Texto: Exibe a descrição do jogo logo abaixo do nome.
 Espaçamento: SizedBox é usado para adicionar espaçamento vertical entre os elementos.
 
-Resumo
+Resumo:
+
 Esse código monta uma tela com uma lista de jogos associados a Akira Toriyama, exibindo o nome e a descrição de cada jogo. A barra superior contém botões para navegar entre outras telas (Tra e Ser). Essa interface é simples e usa Column para listar os jogos com uma aparência organizada.
 
 ![925d71e2-ff8a-4f42-921a-8833e7daebb7](https://github.com/user-attachments/assets/ed9f64db-b621-4b4b-89dd-a515309d9709)
@@ -158,7 +163,8 @@ Container: Exibe o nome da série com um fundo roxo escuro e bordas arredondadas
 Texto: Exibe a descrição da série logo abaixo do nome.
 Espaçamento: SizedBox adiciona espaço entre os itens para melhorar a legibilidade.
 
-Resumo
+Resumo:
+
 Esse código cria uma tela onde cada série de Akira Toriyama é exibida com nome e descrição. A AppBar tem botões de navegação para outras telas (Jog e Fil), e os itens da lista são apresentados de forma organizada com Column e espaçamento. A interface é simples e estilizada para destacar cada série de forma clara.
 
 ![0a17516f-2d8c-426d-98fe-461ce6a02d5b](https://github.com/user-attachments/assets/ebf7951f-66b2-4d98-90a3-e7c961de12cc)
@@ -195,7 +201,8 @@ Estilização:
 O estilo dos botões é definido por ButtonStyle, com backgroundColor, foregroundColor, padding, fixedSize, e shape.
 Isso cria botões com aparência uniforme e estilo consistente para navegação entre as telas.
 
-Resumo
+Resumo:
+
 Este código cria uma tela com duas imagens exibidas no centro e três botões que permitem navegar para telas diferentes (Jogos, Séries, Filmes). Ele usa Navigator.push para a navegação e estiliza os botões para consistência na aparência.
 
 ![7432295c-b0f0-44c5-aee6-eb5ebbbf05ee](https://github.com/user-attachments/assets/21b1e5c0-50a1-4a4f-9dbe-decd6890bb25)
@@ -235,7 +242,8 @@ Navegação com Navigator.push:
 
 Cada botão direciona para uma tela específica (Bio, Emp, ou Tra) ao ser pressionado, usando Navigator.push para empilhar a nova tela sobre a atual.
 
-Resumo
+Resumo:
+
 Este aplicativo cria uma tela de menu inicial com imagens e botões que levam a outras telas relacionadas ao trabalho de Akira Toriyama, com navegação simples e estilização para uma experiência visual consistente.
 
 ![5ce6145f-602a-4d80-882c-b74cb3d71adb](https://github.com/user-attachments/assets/38342c64-0eb8-4f93-a7f2-ff640924552d)
